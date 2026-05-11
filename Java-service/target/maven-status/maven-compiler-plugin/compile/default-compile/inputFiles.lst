@@ -1,0 +1,10 @@
+/Users/anshkhattar/Desktop/assessments/Java-service/src/main/java/com/reportservice/ReportServiceApplication.java
+/Users/anshkhattar/Desktop/assessments/Java-service/src/main/java/com/reportservice/client/StudentApiClient.java
+/Users/anshkhattar/Desktop/assessments/Java-service/src/main/java/com/reportservice/config/HttpConfig.java
+/Users/anshkhattar/Desktop/assessments/Java-service/src/main/java/com/reportservice/controller/StudentReportController.java
+/Users/anshkhattar/Desktop/assessments/Java-service/src/main/java/com/reportservice/dto/ApiResponseDto.java
+/Users/anshkhattar/Desktop/assessments/Java-service/src/main/java/com/reportservice/dto/StudentDto.java
+/Users/anshkhattar/Desktop/assessments/Java-service/src/main/java/com/reportservice/exception/GlobalExceptionHandler.java
+/Users/anshkhattar/Desktop/assessments/Java-service/src/main/java/com/reportservice/exception/StudentNotFoundException.java
+/Users/anshkhattar/Desktop/assessments/Java-service/src/main/java/com/reportservice/pdf/PdfGeneratorService.java
+/Users/anshkhattar/Desktop/assessments/Java-service/src/main/java/com/reportservice/service/StudentReportService.java
