@@ -45,7 +45,6 @@ public class StudentApiClient {
     public StudentDto getStudentById(int id) {
         String url = backendBaseUrl + "/api/v1/students/" + id;
 
-        // First attempt without auth: only login if backend actually requires it (401/403).
         try {
             log.info("Calling backend student API: {}", url);
             return fetchStudent(url, null);
@@ -92,7 +91,6 @@ public class StudentApiClient {
             }
             return body.getData();
         } catch (HttpClientErrorException.NotFound e) {
-            // Backend returns {"error":"Student not found"} with 404.
             throw new StudentNotFoundException("Student not found");
         } catch (ResourceAccessException e) {
             throw new ResponseStatusException(HttpStatus.BAD_GATEWAY, "Backend unavailable");
@@ -144,7 +142,6 @@ public class StudentApiClient {
     }
 
     private String extractNonEmptyCookie(List<String> setCookies, String cookieName) {
-        // Example: accessToken=<jwt>; Max-Age=900; Domain=localhost; Path=/; HttpOnly; Secure; SameSite=Lax
         Pattern pattern = Pattern.compile(cookieName + "=([^;]*)");
         for (String header : setCookies) {
             Matcher matcher = pattern.matcher(header);

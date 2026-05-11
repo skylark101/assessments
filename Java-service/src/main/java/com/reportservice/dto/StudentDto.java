@@ -11,7 +11,6 @@ public class StudentDto {
     private String name;
     private String email;
 
-    // Backend JSON uses "class" (reserved word in Java).
     @JsonProperty("class")
     private String studentClass;
 
